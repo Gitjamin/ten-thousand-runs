@@ -1,0 +1,171 @@
+{
+ "phase": [
+  {
+   "cars": 11,
+   "density_per_km": 47.8,
+   "jam_share": 0.0,
+   "mean_kmh": 46.1804420141889,
+   "flow_per_hour": 2208.629835461208
+  },
+  {
+   "cars": 12,
+   "density_per_km": 52.2,
+   "jam_share": 0.0,
+   "mean_kmh": 45.20522136728853,
+   "flow_per_hour": 2358.533288728097
+  },
+  {
+   "cars": 13,
+   "density_per_km": 56.5,
+   "jam_share": 0.0,
+   "mean_kmh": 44.064624475257,
+   "flow_per_hour": 2490.6092094710475
+  },
+  {
+   "cars": 14,
+   "density_per_km": 60.9,
+   "jam_share": 0.0,
+   "mean_kmh": 42.790960331752615,
+   "flow_per_hour": 2604.66715062842
+  },
+  {
+   "cars": 15,
+   "density_per_km": 65.2,
+   "jam_share": 0.0,
+   "mean_kmh": 41.34362274152842,
+   "flow_per_hour": 2696.323222273593
+  },
+  {
+   "cars": 16,
+   "density_per_km": 69.6,
+   "jam_share": 0.0,
+   "mean_kmh": 39.74258985215875,
+   "flow_per_hour": 2764.701902758869
+  },
+  {
+   "cars": 17,
+   "density_per_km": 73.9,
+   "jam_share": 0.0,
+   "mean_kmh": 37.97467504405345,
+   "flow_per_hour": 2806.82380760395
+  },
+  {
+   "cars": 18,
+   "density_per_km": 78.3,
+   "jam_share": 0.0,
+   "mean_kmh": 36.05485604196936,
+   "flow_per_hour": 2821.684385893254
+  },
+  {
+   "cars": 19,
+   "density_per_km": 82.6,
+   "jam_share": 0.0,
+   "mean_kmh": 33.98104091779757,
+   "flow_per_hour": 2807.129467122408
+  },
+  {
+   "cars": 20,
+   "density_per_km": 87.0,
+   "jam_share": 0.0,
+   "mean_kmh": 31.54776521449116,
+   "flow_per_hour": 2743.283931694884
+  },
+  {
+   "cars": 21,
+   "density_per_km": 91.3,
+   "jam_share": 0.015,
+   "mean_kmh": 28.114740625203282,
+   "flow_per_hour": 2566.9980570837774
+  },
+  {
+   "cars": 22,
+   "density_per_km": 95.7,
+   "jam_share": 0.5075,
+   "mean_kmh": 21.406500010002745,
+   "flow_per_hour": 2047.5782618263497
+  },
+  {
+   "cars": 23,
+   "density_per_km": 100.0,
+   "jam_share": 0.9825,
+   "mean_kmh": 14.22110256337525,
+   "flow_per_hour": 1422.1102563375252
+  },
+  {
+   "cars": 24,
+   "density_per_km": 104.3,
+   "jam_share": 1.0,
+   "mean_kmh": 10.7945102356256,
+   "flow_per_hour": 1126.383676760932
+  },
+  {
+   "cars": 25,
+   "density_per_km": 108.7,
+   "jam_share": 1.0,
+   "mean_kmh": 9.446269876656094,
+   "flow_per_hour": 1026.7684648539234
+  },
+  {
+   "cars": 26,
+   "density_per_km": 113.0,
+   "jam_share": 1.0,
+   "mean_kmh": 8.529280471465446,
+   "flow_per_hour": 964.1795315569636
+  },
+  {
+   "cars": 27,
+   "density_per_km": 117.4,
+   "jam_share": 1.0,
+   "mean_kmh": 7.7253497961071425,
+   "flow_per_hour": 906.8888891082298
+  },
+  {
+   "cars": 28,
+   "density_per_km": 121.7,
+   "jam_share": 1.0,
+   "mean_kmh": 7.040394935086109,
+   "flow_per_hour": 857.0915573148308
+  },
+  {
+   "cars": 29,
+   "density_per_km": 126.1,
+   "jam_share": 1.0,
+   "mean_kmh": 6.326259133858869,
+   "flow_per_hour": 797.6587603561183
+  },
+  {
+   "cars": 30,
+   "density_per_km": 130.4,
+   "jam_share": 1.0,
+   "mean_kmh": 5.689947672473566,
+   "flow_per_hour": 742.1670877139434
+  }
+ ],
+ "av": {
+  "human": {
+   "mean_kmh": 13.48027284294175,
+   "speed_std_kmh": 10.88916960924563,
+   "runs_with_standstill": 0.936,
+   "hard_brakes_per_car_min": 29.68389393939394,
+   "stopped_share": 0.31618563131313565
+  },
+  "one_av": {
+   "mean_kmh": 26.837545852496454,
+   "speed_std_kmh": 0.7314996013790255,
+   "runs_with_standstill": 0.0,
+   "hard_brakes_per_car_min": 0.005969696969696969,
+   "stopped_share": 0.0
+  }
+ },
+ "wave_kmh": -11.358796171481346,
+ "runs_total": 10000,
+ "cure": {
+  "mean_kmh": 18.45856012800725,
+  "std_kmh": 0.9042440733982405,
+  "runs_with_standstill": 0.0
+ },
+ "hero": {
+  "first_stop": 275.40000000000003,
+  "last_stop": 427.90000000000003
+ }
+}
